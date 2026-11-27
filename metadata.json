@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Realm Tournament",
+  "description": "Dark 2D arcade fighting game with original warriors, procedural skeletal animation, multi-touch controls, AI ladder, and Web Audio sound.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
